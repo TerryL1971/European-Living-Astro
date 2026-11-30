@@ -1668,6 +1668,48 @@ pharmacies, and a second real-estate/property-management search in
 Neumarkt; the town is sparse enough that, like Baumholder, it may take
 several more dedicated research days before most categories open.
 
+**2026-11-30: Hohenfels research day 2, 0 sends — the exact niches flagged
+after opening day (Steuerberater/tax, pharmacy, 2nd real-estate) turned up
+dry.** ~40 WebSearch calls across Neumarkt i.d. Oberpfalz and Parsberg.
+Real-estate: Rätzer, nm-Immobilien, PFEIFFER, Feldbusch — directory
+phone/address only, no own-site email; Gloßner Immobilien has an email
+(info@glossner-immo.de) but it only surfaces on Sellwerk (third-party
+aggregator), never confirmed on glossner-immo.de itself, plus zero English
+evidence — held back on both guardrails. VON POLL Altdorf (standing
+near-miss) re-checked, still masked/placeholder-only. Pharmacies
+(Löwen-Apotheke ×2, Stadt-Apotheke Parsberg, Paracelsus-Apotheke): no
+English evidence for any branch. No English-confirmed dentist in
+Neumarkt; the official USAG Bavaria host-nation vet PDF only flags
+"some/little English" for the nearest vets (Mantel, Pressath), a
+geographic stretch and weak fit either way. Education (Lernstudio
+Barbarossa, Studienkreis — both have a Neumarkt branch) and a
+long-running photographer (Foto Hailer GmbH, est. 1903) both came up with
+no published email. Automotive and home-services found nothing beyond the
+already-declined Rümpel Meister template. **0 leads cleared the full bar**
+(English/American-fit evidence + own-site published email + confirmed
+still-operating) — a continuation of the documented Hohenfels/Bavaria
+research ceiling (now a 2nd Hohenfels research day with only 1 total
+send), not an infrastructure failure; WebSearch worked normally throughout,
+Gmail/GitHub were never reached because nothing cleared the bar to send.
+Spare research budget also re-checked standing cross-base near-misses —
+Wagner Immobilien Wiesbaden (still unresolved, email only ever surfaces on
+a third-party JotForm), Autohaus Nahetal/Baumholder (still zero
+English-staff evidence), Danielle Gengenbach Photography/Baumholder (site
+confirmed, still no visible email), Sydney Snaps/Baumholder (couldn't
+relocate it at all) — none resolved. Found Books R Magic, a Ramstein AB
+on-base used bookstore with a published email, but it's base-access-only,
+same poor fit as Patch Thrift Shop — not recommended. Per the rotation
+rule this is Hohenfels' 1st zero-send day (opening day 2026-11-27 had 1
+send), so no rotation trigger yet — one more consecutive zero-send day
+would trigger a move to the next open area. Verification sweep: the next
+batch (5 entries dated 2026-08-31, hitting 90 days today) was run — see
+"Still-in-business verification" below; two results came back `unclear`
+(American Business Center, Mobile Tierarztpraxis Mobipet) where the prior
+check had found them `open` via direct-site evidence not reproduced by
+today's searches — no closure signal found for either, treated as
+inconclusive rather than a downgrade per the weak-evidence guardrail, and
+flagged for a direct-site/Facebook re-check next pass rather than acted on.
+
 ## Known issues (as of 2026-08-25)
 
 Runs from 2026-08-21 through 2026-08-25 sent **zero** emails — not a
@@ -2534,6 +2576,22 @@ was no new-lead verification (check 1) to perform either.
    via the official Bundesnotarkammer registry's current (3 Nov 2026)
    snapshot showing him still actively practicing, no closure signal of
    any kind.
+
+   **2026-11-30:** the 5 oldest-remaining entries (dated 2026-08-31) hit
+   90+ days today and were re-checked (check 2) — The Used Car Guys -
+   Ramstein and The Auld Rogue remain `open` (current aggregator presence,
+   no closure signal); American Business Center and Mobile Tierarztpraxis
+   Mobipet came back `unclear` (today's searches couldn't re-surface the
+   direct-site/Facebook evidence the 2026-08-31 check relied on, but no
+   closure signal either — not treated as a downgrade, worth a direct
+   re-check next pass); Hair and There remains `unclear` (unchanged,
+   persistently unfindable small/home-based operation). No closures.
+   This was also a zero-send day for new leads (see the Hohenfels section
+   above for the full account), so there was no new-lead verification
+   (check 1) to perform. The next batch (5 entries dated 2026-09-01:
+   City Drive Fahrschule, Coached With Flavor, Casa Doni Schönaich, MD
+   Foiientechnik, Used Car Guys Spangdahlem) becomes due around
+   2026-12-01/12-02.
 
    **Still true as of 2026-11-19:** re-checked before this run — oldest
    verification-log entries (2026-08-28) are exactly 83 days old today,
