@@ -30,8 +30,8 @@ legal-business, education, hbb (business services)
 2. **Kaiserslautern Military Community** (Ramstein, Vogelweh, Landstuhl) — largest U.S. population in Germany, do next
 3. **Wiesbaden** (USAG Wiesbaden / Clay Kaserne)
 4. **Bavaria bases** (Grafenwöhr, Vilseck, Ansbach, Illesheim) — more spread out
-5. **Spangdahlem / Trier** (Spangdahlem AB, Bitburg, Trier, Wittlich) — opened 2026-11-12, 0 sends so far (genuinely sparse area, see Status by base)
-6. **Frankfurt** (the Wiesbaden–Frankfurt corridor: Frankfurt, Offenbach, Mainz, Darmstadt) — opened 2026-11-12, 0 sends so far. Leads already parked as "Frankfurt-based, not a fit" for Stuttgart/Wiesbaden (e.g. americanfoodclub.de in Offenbach, RelaxStay24) now live here
+5. **Spangdahlem / Trier** (Spangdahlem AB, Bitburg, Trier, Wittlich) — opened 2026-11-12, 1 send as of 2026-12-01 (genuinely sparse area, see Status by base)
+6. **Frankfurt** (the Wiesbaden–Frankfurt corridor: Frankfurt, Offenbach, Mainz, Darmstadt) — opened 2026-11-12, 2 sends as of 2026-12-01. Leads already parked as "Frankfurt-based, not a fit" for Stuttgart/Wiesbaden (e.g. americanfoodclub.de in Offenbach, RelaxStay24) now live here
 7. **Garmisch** (Garmisch-Partenkirchen — Edelweiss Lodge and Resort, George C. Marshall Center) — opened 2026-11-13, 5 sends as of 2026-11-17, hit its 2nd consecutive zero-send day 2026-11-19 (1st was 2026-11-18) — per the rotation rule, parked for now
 8. **Baumholder** (USAG Rheinland-Pfalz — Baumholder, a small ~4,200-resident town) — opened 2026-11-19, 2 sends so far across 2 categories (restaurants, real-estate) as of 2026-11-20
 9. **Hohenfels** (USAG Bavaria — Hohenfels Training Area / JMRC) — opened 2026-11-27 after Baumholder hit its 2nd consecutive zero-send day (11-25, 11-26), triggering the rotation rule. 1 send so far (legal-business). Terry, 2026-11-11: "You can also reach Spangdahlem - Trier, Grafenwöhr, Vilseck, Ansbach, Garmisch, Wiesbaden-Frankfurt, etc."
@@ -1135,6 +1135,27 @@ form. **0 emails sent**, 2nd dry day in a row for this base area. Per the
 2026-11-11 rotation rule, next run should move on to Garmisch (opened this
 same run, see below) rather than a 3rd Spangdahlem day.
 
+**2026-12-01: first Spangdahlem/Trier send, 18 days after the base was parked.**
+Opened legal-business with Notarin Daniela Schmied-Kovarik (Kurfuerstenstrasse 9,
+54516 Wittlich — Wittlich is explicitly in this base's own catchment description),
+sourced via the official Bundesnotarkammer Notarverzeichnis (current as of
+2026-11-03), English/French/Italian confirmed, own-name-domain email
+(notarin@schmied-kovarik.de) — same official-registry evidence standard already
+used for KMC's Notar Dr. David Siegel and Hohenfels' Notar Dr. Christian Mickisch.
+One near-miss found and held back: VON POLL IMMOBILIEN Trier (Jakobstrasse 6,
+real-estate) — an initial search claimed trier@von-poll.com appears on multiple
+von-poll.com listings, but two follow-up quoted-string verification searches found
+zero pages mentioning that address at all, the same false-positive pattern already
+flagged for Hager Dental/Roadhouse Ktown/LBS Cargo, so it was not used. Engel &
+Voelkers' own-named "Wittlich-Land" coverage area was also tried — routes only to a
+generic advisor-contact form, no named agent or email. This run's research budget
+was split across Hohenfels/Wiesbaden/Spangdahlem/Frankfurt once Hohenfels (the
+day's original focus) ran dry for a 2nd consecutive day — see the Hohenfels section
+and log.csv for the full account. **Next for Spangdahlem:** VON POLL Trier is worth
+a direct Contact-page read if a fetch-capable path ever opens; home-services,
+healthcare, restaurants, shopping, automotive, education, and hbb all remain at 0
+Spangdahlem-specific sends.
+
 ### Frankfurt corridor — opened 2026-11-12
 Already had before outreach started: nothing (zero Frankfurt/Offenbach/
 Mainz/Darmstadt entries in businesses-snapshot.json). Two leads carried
@@ -1176,6 +1197,29 @@ list didn't surface in search snippets — worth a direct read if a
 fetch-capable path ever opens. **0 emails sent**, 2nd dry day in a row.
 Per the 2026-11-11 rotation rule, next run should move on to Garmisch
 rather than a 3rd Frankfurt day.
+
+**2026-12-01: first Frankfurt sends, 18 days after the base was parked, opening two
+categories at once.** Legal-business: KERN AG Frankfurt Headquarters
+(Kurfuerstenstrasse 1, 60486 Frankfurt am Main, kern.frankfurt@e-kern.com) — a
+distinct office from the already-sent KERN Wiesbaden branch (2026-10-19), same
+multi-location-same-brand precedent as Obermayr Europa-Schule/Rosenkindergarten and
+KMC's Chiropractic White sends; the email is confirmed directly on e-kern.com's own
+Frankfurt-headquarters location page (both EN and US-locale versions) after an
+initial search summary had only inferred the address from KERN's other-office
+naming pattern rather than citing it — resolved with a second, more specific search
+rather than used on the inference. Education: Phorms Frankfurt Taunus/PhorMinis
+Steinbach (Waldstrasse 91, 61449 Steinbach/Taunus, frankfurt-taunus@phorms.de) — a
+bilingual German-English kindergarten-through-secondary campus, same category fit
+as Obermayr Europa-Schule (Wiesbaden); the email is confirmed on the school's own
+current Legal Notice and Contact pages, not the stale 2019 flyer address that
+surfaced first. Two near-misses held back: Strothoff International School
+(Dreieich) — still has the same conflicting-email problem flagged 2026-11-12/13,
+unresolved; U.S. Tax & Legal (Bockenheimer Landstrasse, Frankfurt) and Prinz.tax —
+both real US-tax firms serving Frankfurt, neither with a findable email. See the
+Hohenfels section for why today's research pivoted here. **Next for Frankfurt:**
+Strothoff is worth a direct-site read if a fetch-capable path ever opens;
+real-estate, restaurants, home-services, automotive, shopping, healthcare, and hbb
+all remain at 0 Frankfurt-specific sends.
 
 ### Garmisch — opened 2026-11-13
 Already had before outreach started: nothing (zero Garmisch entries in
@@ -1709,6 +1753,30 @@ check had found them `open` via direct-site evidence not reproduced by
 today's searches — no closure signal found for either, treated as
 inconclusive rather than a downgrade per the weak-evidence guardrail, and
 flagged for a direct-site/Facebook re-check next pass rather than acted on.
+
+**2026-12-01: Hohenfels research day 3, 0 Hohenfels-specific sends — a 2nd
+consecutive zero-send day for this base, but research budget was redirected
+mid-run rather than parked on a non-existent "next area."** ~10 WebSearch calls
+tried the niches not yet attempted for Neumarkt/Parsberg (English-speaking
+optician/physiotherapist/eye doctor, Umzug/Reinigung/Handwerker, Autohaus,
+photographer) plus a fresh Steuerberater/Versicherungsmakler pass — every query
+found real, named businesses (confirmed one new English-evidence healthcare hit,
+Allgemeinarztpraxis Dr. Elisabeth Sturm-Wittl, English+French per
+arzt-auskunft.de, but no contact info anywhere) but nothing cleared the
+publish-own-email bar. Per the 2026-11-11 rotation rule, 2 consecutive zero-send
+days would normally trigger a move to "the next open area in the list" — but
+Hohenfels is the last area in the priority order (all 9 are now open), so there
+is no next area to open. Interpreting the rule's intent (stop grinding a dry
+area, work the accumulated backlog instead), the remaining research budget for
+today was redirected to standing near-misses and fresh niches across the other
+open base areas — this is what produced today's 3 actual sends, split between
+Frankfurt (2) and Spangdahlem/Trier (1), both previously parked at 0 since
+mid-November. See the Frankfurt corridor and Spangdahlem/Trier sections above for
+the full account. **Next for Hohenfels:** come back to follow up on its own
+researched/near-miss rows (Allgemeinarztpraxis Sturm-Wittl's missing contact info,
+Gloßner Immobilien's third-party-only email, VON POLL Altdorf) rather than a 4th
+full ground-zero sweep; otherwise keep the budget on Frankfurt/Spangdahlem, which
+just proved to have room left, or the long-standing Wiesbaden/Bavaria backlogs.
 
 ## Known issues (as of 2026-08-25)
 
@@ -2614,6 +2682,22 @@ was no new-lead verification (check 1) to perform either.
    real-estate) was checked for still-operating status before sending
    (check 1) — see its log.csv note for the evidence (large active
    national franchise, current office/listing pages, no closure signal).
+
+   **2026-12-01: ran the 5 entries flagged above as coming due today,
+   completing the snapshot's 2nd full 90-day rotation (17/17 businesses now
+   re-checked at least twice).** City Drive Fahrschule (open, live golocal.de
+   listing) and Casa Doni Schönaich (open, live swipein.restaurant listing
+   with current service details) both re-confirmed open. Coached With Flavor
+   and MD Foiientechnik both came back `unclear` — neither could be
+   re-located under its name today (the organizer page and Facebook page
+   that confirmed them in September didn't resurface), but no closure signal
+   was found either, same small-operator search-indexing gap already seen
+   with Cookies with Dolly/Hair and There. Used Car Guys Spangdahlem
+   re-confirmed `open` via the same parent-company multi-location Bookoo
+   evidence pattern already used for its Kaiserslautern/Grafenwöhr/Ramstein
+   sister locations. Check 1 (new leads): all 3 of today's new sends (KERN AG
+   Frankfurt, Notarin Schmied-Kovarik, Phorms Frankfurt Taunus) were
+   confirmed still-operating before sending — see their log.csv notes.
 
 **Recording results** — append every existing-listing check to
 `outreach/verification-log.csv` (columns:
