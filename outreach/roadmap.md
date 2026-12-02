@@ -31,7 +31,7 @@ legal-business, education, hbb (business services)
 3. **Wiesbaden** (USAG Wiesbaden / Clay Kaserne)
 4. **Bavaria bases** (Grafenwöhr, Vilseck, Ansbach, Illesheim) — more spread out
 5. **Spangdahlem / Trier** (Spangdahlem AB, Bitburg, Trier, Wittlich) — opened 2026-11-12, 1 send as of 2026-12-01 (genuinely sparse area, see Status by base)
-6. **Frankfurt** (the Wiesbaden–Frankfurt corridor: Frankfurt, Offenbach, Mainz, Darmstadt) — opened 2026-11-12, 2 sends as of 2026-12-01. Leads already parked as "Frankfurt-based, not a fit" for Stuttgart/Wiesbaden (e.g. americanfoodclub.de in Offenbach, RelaxStay24) now live here
+6. **Frankfurt** (the Wiesbaden–Frankfurt corridor: Frankfurt, Offenbach, Mainz, Darmstadt) — opened 2026-11-12, 5 sends as of 2026-12-02. Leads already parked as "Frankfurt-based, not a fit" for Stuttgart/Wiesbaden (e.g. americanfoodclub.de in Offenbach, RelaxStay24) now live here
 7. **Garmisch** (Garmisch-Partenkirchen — Edelweiss Lodge and Resort, George C. Marshall Center) — opened 2026-11-13, 5 sends as of 2026-11-17, hit its 2nd consecutive zero-send day 2026-11-19 (1st was 2026-11-18) — per the rotation rule, parked for now
 8. **Baumholder** (USAG Rheinland-Pfalz — Baumholder, a small ~4,200-resident town) — opened 2026-11-19, 2 sends so far across 2 categories (restaurants, real-estate) as of 2026-11-20
 9. **Hohenfels** (USAG Bavaria — Hohenfels Training Area / JMRC) — opened 2026-11-27 after Baumholder hit its 2nd consecutive zero-send day (11-25, 11-26), triggering the rotation rule. 1 send so far (legal-business). Terry, 2026-11-11: "You can also reach Spangdahlem - Trier, Grafenwöhr, Vilseck, Ansbach, Garmisch, Wiesbaden-Frankfurt, etc."
@@ -1221,6 +1221,32 @@ Strothoff is worth a direct-site read if a fetch-capable path ever opens;
 real-estate, restaurants, home-services, automotive, shopping, healthcare, and hbb
 all remain at 0 Frankfurt-specific sends.
 
+**2026-12-02: 3 more Frankfurt sends, pushing legal-business to 2 and opening
+real-estate.** Legal-business: Fachübersetzungsdienst Frankfurt
+(frankfurt@fachuebersetzungsdienst.com) — same multi-location translation-agency
+brand already successful for Fachübersetzungsdienst Kaiserslautern (KMC), email
+confirmed via quoted-string search directly on fachuebersetzungsdienst.com's own
+Frankfurt page; and Trusted Translations Frankfurt
+(frankfurt@trustedtranslations.eu) — explicitly offers certified translations for
+USCIS/U.S. government agencies, email confirmed on trustedtranslations.com's own
+Frankfurt contact page. Real-estate: Fidelio Relocation (info@fidelio-relocation.de)
+— relocation-services firm founded 1997, Frankfurt office, opens this category
+(0 sent since the base opened 2026-11-12); email published on the firm's own site
+in the standard German anti-spam-obfuscated form (info(bittekeinspam)fidelio-
+relocation.de), decoded per the standard convention rather than inferred. All 3
+confirmed still-operating before sending (live sites, no closure signal) — see
+log.csv notes. Near-misses held back/no-email, logged for a future pass: AWAFS/
+American Food Club (shopping, conflicting emails across 3 sources, same
+never-use-conflicting-email guardrail as Strothoff); Centers for Counseling and
+Wellness International, Ruven Hanohov, MAIN MEDIC ALL/Dr. Jenifer Blythe, Dr.
+Stracke & Kollegen (all healthcare, no own-site email found); Chicago
+Meatpackers (restaurants, best English-staff evidence found but no email/site).
+Strothoff International School re-checked, still unresolved (conflicting emails
+persist). **Next for Frankfurt:** home-services, restaurants, automotive,
+shopping, healthcare, and hbb all remain at 0 Frankfurt-specific sends; the
+healthcare near-misses above (especially MAIN MEDIC ALL) are worth a direct-site
+follow-up if a fetch-capable path ever opens.
+
 ### Garmisch — opened 2026-11-13
 Already had before outreach started: nothing (zero Garmisch entries in
 businesses-snapshot.json). All 9 categories start from zero.
@@ -1777,6 +1803,12 @@ researched/near-miss rows (Allgemeinarztpraxis Sturm-Wittl's missing contact inf
 Gloßner Immobilien's third-party-only email, VON POLL Altdorf) rather than a 4th
 full ground-zero sweep; otherwise keep the budget on Frankfurt/Spangdahlem, which
 just proved to have room left, or the long-standing Wiesbaden/Bavaria backlogs.
+
+**2026-12-02:** no dedicated Hohenfels research day — per the plan above, budget
+stayed on Frankfurt (which produced today's 3 sends, see Frankfurt corridor
+section). Gloßner Immobilien was re-checked opportunistically: still unresolved,
+its email still surfaces only on the Sellwerk third-party aggregator with zero
+English evidence, held back unchanged.
 
 ## Known issues (as of 2026-08-25)
 
@@ -2698,6 +2730,21 @@ was no new-lead verification (check 1) to perform either.
    sister locations. Check 1 (new leads): all 3 of today's new sends (KERN AG
    Frankfurt, Notarin Schmied-Kovarik, Phorms Frankfurt Taunus) were
    confirmed still-operating before sending — see their log.csv notes.
+
+   **2026-12-02: the 17th and last entry (The Used Car Guys - Stuttgart, first
+   and only prior check 2026-09-02) hit 90+ days today, genuinely completing the
+   snapshot's 2nd full 90-day rotation.** Direct name-exact search came back
+   thinner than usual — no Facebook/Maps/named review resurfaced this round —
+   but two active Bookoo.com classified postings describing a UsedCarGuys sales
+   consultant/dealer in Schönaich/Stuttgart serving the US military community
+   are consistent with the same parent-brand multi-location evidence pattern
+   already used to confirm its Ramstein/Ktown/Spangdahlem/Grafenwöhr sister
+   locations open; no closure signal of any kind found. Logged `open` per the
+   weak-evidence guardrail, flagged for a future direct-site/Facebook follow-up
+   given the thinner evidence. Check 1 (new leads): today's 3 Frankfurt sends
+   (Fachübersetzungsdienst Frankfurt, Trusted Translations Frankfurt, Fidelio
+   Relocation) were all confirmed still-operating before sending — see their
+   log.csv notes.
 
 **Recording results** — append every existing-listing check to
 `outreach/verification-log.csv` (columns:
