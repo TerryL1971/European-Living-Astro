@@ -1221,6 +1221,43 @@ Strothoff is worth a direct-site read if a fetch-capable path ever opens;
 real-estate, restaurants, home-services, automotive, shopping, healthcare, and hbb
 all remain at 0 Frankfurt-specific sends.
 
+**2026-12-03: 1 more Frankfurt send (legal-business' 4th), after a genuinely
+exhaustive ~60-WebSearch-call sweep of every category still at 0 that came back
+otherwise dry.** Sent tes rechtsanwälte steuerberater ("tes legal" / Tietze Enders
+& Partner mbB) — erstkontakt@tes-partner.de, confirmed directly on teslegal.de's
+own cluster/article pages (own-domain contact block repeated across the firm's own
+English-speaking-expat-tax content), not a third-party aggregator; personalized on
+the firm's own "why Frankfurt/Bad Soden expats struggle to find an English-speaking
+tax advisor" article series. Everything else tried today across automotive,
+healthcare, restaurants, shopping, home-services, and hbb (the six categories still
+at 0) found real, named, often genuinely English-evidence-confirmed businesses but
+hit the same own-site-email gap documented everywhere else in this project:
+A.V.U.S.-Automobile (Hanau, explicit Volvo Diplomat/Expat/Military sales for the
+Frankfurt Rhein-Main region — exceptionally strong fit, but its only email
+surfaces only on Volvo's own page, never avus-automobile.com itself); Fahrschule
+Brauer (Frankfurt-Sindlingen, English-language license-conversion specialist since
+1982, no email anywhere); filu Veterinary Frankfurt Nordend (own FAQ confirms an
+English-speaking team, but only a careers-address email exists, not a
+patient-contact one); MTL Moving (Frankfurt RheinMain, explicit English service,
+no contact found); Cheryl Koenig Relocation Services Group and two Engel &
+Völkers Frankfurt advisors (David Dolbniak, Erika Banks — both "Contact me"-form
+only, the same standing E&V pattern already declined for
+Wiesbaden/Baumholder/Garmisch/Idar-Oberstein); Headlines Haircutting (Westend,
+self-described leading English-speaking salon, phone-only); Taxmain
+(findenglish.de-listed English-speaking Frankfurt tax/audit firm, no email found);
+three English-unconfirmed Darmstadt vets. Re-checked StB Anton Braun's standing
+conflicting-email problem (first flagged 2026-11-12) — still unresolved, a
+third-party Qonto listing gives a different address for the English vs. German
+version of the same profile, neither ever confirmed on abraun.tax itself. Also
+re-confirmed MAIN MEDIC ALL and Chicago Meatpackers (2026-12-02 near-misses) still
+have no findable email. **Next for Frankfurt:** automotive, healthcare,
+restaurants, shopping, home-services, and hbb all remain at 0 Frankfurt-specific
+sends despite now three dedicated research days (12-01, 12-02, 12-03) —
+A.V.U.S.-Automobile and Fahrschule Brauer are automotive's strongest near-misses,
+MTL Moving opens a home-services near-miss, all blocked only by no findable
+own-site email; worth a direct-site-read follow-up on any of them if a
+fetch-capable path ever opens.
+
 **2026-12-02: 3 more Frankfurt sends, pushing legal-business to 2 and opening
 real-estate.** Legal-business: Fachübersetzungsdienst Frankfurt
 (frankfurt@fachuebersetzungsdienst.com) — same multi-location translation-agency
@@ -2745,6 +2782,14 @@ was no new-lead verification (check 1) to perform either.
    (Fachübersetzungsdienst Frankfurt, Trusted Translations Frankfurt, Fidelio
    Relocation) were all confirmed still-operating before sending — see their
    log.csv notes.
+
+   **2026-12-03: zero new verification-log rows (check 2) — the snapshot's 2nd
+   full 90-day rotation finished just yesterday (12-02), so every one of the 17
+   entries is freshly re-checked (7-77 days old) and nowhere near due again
+   (next entries open up ~2027-02-24).** Check 1 (new leads): today's one new
+   send (tes rechtsanwälte steuerberater / "tes legal", Frankfurt legal-business)
+   was confirmed still-operating before sending — active current articles,
+   named practicing lawyers, no closure signal — see its log.csv note.
 
 **Recording results** — append every existing-listing check to
 `outreach/verification-log.csv` (columns:
